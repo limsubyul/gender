@@ -1,4 +1,4 @@
-* 공공산후조리원 접근성 분석 재현용 do-file v2 (Stata 15 이상)
+* 공공산후조리원 접근성 분석 재현용 
 * 자료: sigungu_postpartum_v2.csv (시군구 229개 단위, 2018 경계, 일반구는 시로 통합)
 * 주요 변수
 *   n_all 산후조리원 수, public 공공 소재(1), n_private 민간 수, has_any 시설 있음(1)
