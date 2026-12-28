@@ -1,5 +1,5 @@
-* 최종보고서(12/23 수정본) 표 9와 4.1, 4.3의 추가 수치 재현 (Stata 15 이상)
-* 자료: sigungu_postpartum_v2.csv. 검산값은 Python으로 계산했다.
+* 최종보고서 표 9와 4.1, 4.3의 추가 수치 재현
+* 자료: sigungu_postpartum_v2.csv.
 clear all
 import delimited "sigungu_postpartum_v2.csv", encoding("utf-8") case(preserve) clear
 
