@@ -1,11 +1,10 @@
 * MDIS 출생 연간자료(B형) 다문화 출생과 산후조리원 접근성 결합 분석 (Stata 15 이상)
 * 원자료: 2022~2025년 csv 4개(971,872건), 접근성 자료: sigungu_postpartum_v2.csv(229개 시군구)
-* 괄호 안 "검산값"은 같은 절차를 Python으로 계산한 값이다. Stata 결과와 대조할 것.
 
 clear all
 set more off
 
-* 0. 경로 (폴더를 옮겼으면 이 두 줄만 수정)
+* 0. 경로 
 global mdis "/Users/limsubyul/Downloads/출생_연간자료_B형_20261223_60171_데이터"
 global proj "/Users/limsubyul/Desktop/젠더와 도시계획 개인프로젝트 /최종"
 
